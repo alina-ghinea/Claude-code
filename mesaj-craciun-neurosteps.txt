@@ -2,7 +2,9 @@ Bună ziua, [nume părinte]! 🎄
 
 Pentru că Crăciunul e despre bucurie, ne-am gândit să-i facem un mic cadou lui [nume copil]: o ședință logopedică gratuită 🎁, din partea echipei NeuroSteps.
 
-Vă așteptăm cu drag să stabilim împreună ziua și ora care vă convin. 📅
+📅 Vă așteptăm pe [ziua, data], la ora [ora].
+
+Dacă nu vă convine, spuneți-ne și găsim împreună alt moment.
 
 Sărbători fericite! ✨
 Echipa NeuroSteps 💙
